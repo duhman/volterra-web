@@ -1,0 +1,9 @@
+# Robots.txt for Volterra Norwegian Website
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://volterra.example.com/sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1

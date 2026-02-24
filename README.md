@@ -1,11 +1,34 @@
 # Volterra Web
 
-> Modern company website with AI-powered chat, interactive pricing calculator, and video compositions built with Next.js 16.
+> The existing brochure site couldn't answer visitor questions, explain pricing, or engage property managers outside business hours. This rebuild added AI chat, self-serve pricing, and conversion tracking to turn the website into an active sales channel.
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-black)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8)
 ![Remotion](https://img.shields.io/badge/Remotion-Video-purple)
+
+## The Problem
+
+The static brochure site couldn't answer visitor questions, explain pricing differences between packages, or engage potential customers outside business hours. Property managers -- the primary buyer persona -- visited the site, couldn't find what they needed, and left. No analytics tracked where visitors dropped off.
+
+## What This Does
+
+- **24/7 AI chat** -- RAG-powered chatbot (via n8n webhook) answers questions using the company knowledge base, no staffing required
+- **Interactive pricing calculator** -- Self-serve comparison tool lets property managers evaluate packages without contacting sales
+- **Programmatic video** -- Remotion-powered animated content renders marketing videos from React components, eliminating manual video production
+
+## Impact
+
+| Metric               | Detail                                                         |
+| -------------------- | -------------------------------------------------------------- |
+| Visitor engagement   | 24/7 AI chat without additional staffing                       |
+| Pricing transparency | Self-serve calculator replaced back-and-forth email quotes     |
+| Video production     | Programmatic rendering via Remotion -- no editing tools needed |
+| Conversion tracking  | PostHog event capture across full visitor journey              |
+
+## Part of the Volterra Platform
+
+The AI chat connects to the [Knowledge Engine](../volterra-knowledge-engine/) via n8n workflows, querying the same RAG pipeline that powers the [Semantic Platform](../volterra-semantic-platform/)'s Customer Support GPT. PostHog analytics inform product and strategic planning.
 
 ## Architecture
 
